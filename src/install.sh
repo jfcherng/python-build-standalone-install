@@ -4,11 +4,7 @@ SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 SCRIPT_DIR_REAL="$(readlink -f "${SCRIPT_DIR}")"
 SCRIPT_TMP="${SCRIPT_DIR}/.tmp"
 
-<<<<<<< Updated upstream
-URL_PYTHON_TARBALL_DEFAULT="https://github.com/indygreg/python-build-standalone/releases/download/20261201/cpython-3.15.2+20261201-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
-=======
 URL_PYTHON_TARBALL_DEFAULT="https://github.com/indygreg/python-build-standalone/releases/download/20261208/cpython-3.15.3+20261208-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
->>>>>>> Stashed changes
 URL_PYTHON_TARBALL=${URL_PYTHON_TARBALL:-"${URL_PYTHON_TARBALL_DEFAULT}"}
 URL_PYTHON_TARBALL_SHA256="$(dirname "$URL_PYTHON_TARBALL")/SHA256SUMS"
 
